@@ -1,5 +1,5 @@
 
-![Logo of the project](https://github.com/Lucasdfg07/QueroRemoto/blob/master/app/assets/images/logo.png)
+![Logo of the project](https://github.com/touridev/i-want-remote/blob/master/app/assets/images/logo.png)
 
 
 ## Quero Remoto
@@ -55,19 +55,19 @@ Here are the technologies used in this project.
 
  - Initial Page
 
-![Initial page](https://github.com/Lucasdfg07/QueroRemoto/blob/master/public/images/initial_page.png)
+![Initial page](https://github.com/touridev/i-want-remote/blob/master/public/images/initial_page.png)
 
 - Search by a function tha you are finding a job.
 
-![Search](https://github.com/Lucasdfg07/QueroRemoto/blob/master/public/images/1.png)
-![Search](https://github.com/Lucasdfg07/QueroRemoto/blob/master/public/images/2.png)
+![Search](https://github.com/touridev/i-want-remote/blob/master/public/images/1.png)
+![Search](https://github.com/touridev/i-want-remote/blob/master/public/images/2.png)
 
 
 ## Links
-  - Heroku link: https://queroremoto.herokuapp.com/
-  - Repository: https://github.com/Lucasdfg07/QueroRemoto
+  - Heroku link: https://QueroRemoto.herokuapp.com/
+  - Repository: https://github.com/touridev/i-want-remote
     - In case of sensitive bugs like security vulnerabilities, please contact
-      Lucassiqueiraferandes07@gmail.com directly instead of using issue tracker. We value your effort
+      ftorjob@gmail.com directly instead of using issue tracker. We value your effort
       to improve the security and privacy of this project!
 
   ## Versioning
@@ -79,5 +79,5 @@ Here are the technologies used in this project.
 
   * **Lucas Siqueira Fernandes** 
 
-  Please follow github and join us!
+  Please follow github and join me!
   Thanks to visiting me and good coding!
